@@ -1,9 +1,10 @@
+#
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-05-28 08:56+0300\n"
+"POT-Creation-Date: 2026-12-06 18:30+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -233,7 +234,9 @@ msgid "Seconds before next update"
 msgstr ""
 
 #: schemas/org.gnome.shell.extensions.sensors.gschema.xml:15
-msgid "This is the seconds after CPU temperature extension updates the data from the system"
+msgid ""
+"This is the seconds after CPU temperature extension updates the data from "
+"the system"
 msgstr ""
 
 #: schemas/org.gnome.shell.extensions.sensors.gschema.xml:20
@@ -249,7 +252,8 @@ msgid "Index in panel box"
 msgstr ""
 
 #: schemas/org.gnome.shell.extensions.sensors.gschema.xml:27
-msgid "Index within the selected panel box (0: first, 1: second, ..., -1: last)"
+msgid ""
+"Index within the selected panel box (0: first, 1: second, ..., -1: last)"
 msgstr ""
 
 #: schemas/org.gnome.shell.extensions.sensors.gschema.xml:33
@@ -269,7 +273,9 @@ msgid "Unit"
 msgstr ""
 
 #: schemas/org.gnome.shell.extensions.sensors.gschema.xml:45
-msgid "The unit ('centigrade' or 'fahrenheit') the extension should display the temperature in"
+msgid ""
+"The unit ('centigrade' or 'fahrenheit') the extension should display the "
+"temperature in"
 msgstr ""
 
 #: schemas/org.gnome.shell.extensions.sensors.gschema.xml:50
@@ -397,4 +403,72 @@ msgstr ""
 
 #: schemas/org.gnome.shell.extensions.sensors.gschema.xml:183
 msgid "Enable debug logging from the extension"
+msgstr ""
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:21
+msgid "General"
+msgstr ""
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:59
+msgid "Sensor Polling Interval"
+msgstr ""
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:71
+msgid "Panel Position"
+msgstr ""
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:103
+msgid "Show additional digits after decimal point"
+msgstr ""
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:113
+msgid "lm-sensors"
+msgstr ""
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:114
+msgid "liquidctl"
+msgstr ""
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:114
+msgid "Read sensors from liquidctl (v1.7.0+)"
+msgstr ""
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:117
+msgid "FreeIPMI"
+msgstr ""
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:118
+msgid "Disabled"
+msgstr ""
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:133
+msgid "NVIDIA"
+msgstr ""
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:135
+msgid "Catalyst"
+msgstr ""
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:145
+msgid "Udisks2"
+msgstr ""
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:146
+msgid "Hddtemp"
+msgstr ""
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:147
+msgid "smartctl"
+msgstr ""
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:148
+msgid "nvme-cli"
+msgstr ""
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:163
+msgid "Battery"
+msgstr ""
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:171
+msgid "Group three or more sensors of the same type"
 msgstr ""

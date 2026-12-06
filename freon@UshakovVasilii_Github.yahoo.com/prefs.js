@@ -69,7 +69,7 @@ export default class FreonPreferences extends ExtensionPreferences {
 
         const position_in_panel = new Adw.ComboRow({
             title: _('Panel Position'),
-            model: new Gtk.StringList({strings: ["Left", "Center", "Right"] }),
+            model: new Gtk.StringList({strings: [_("Left"), _("Center"), _("Right")] }),
         })
         this._settings.bind("position-in-panel", position_in_panel, "selected", Gio.SettingsBindFlags.NO_SENSETIVITY);
         group.add(position_in_panel)
@@ -87,7 +87,7 @@ export default class FreonPreferences extends ExtensionPreferences {
         group.add(index_on_panel);
         this._settings.bind('panel-box-index', index_on_panel, 'value', Gio.SettingsBindFlags.DEFAULT);
 
-        group.add(this._addSwitch("Show Icon on Panel", "show-icon-on-panel"));
+        group.add(this._addSwitch(_('Show Icon on Panel'), "show-icon-on-panel"));
         
         const unit_setting = new Adw.ComboRow({
             title: _('Temperature Unit'),
@@ -96,11 +96,11 @@ export default class FreonPreferences extends ExtensionPreferences {
         this._settings.bind("unit", unit_setting, "selected", Gio.SettingsBindFlags.NO_SENSETIVITY);
         group.add(unit_setting);
 
-        group.add(this._addSwitch("Show Temperature Unit", "show-temperature-unit"));
-        group.add(this._addSwitch("Show Rotation Rate Unit", "show-rotationrate-unit"));
-        group.add(this._addSwitch("Show Voltage Unit", "show-voltage-unit"));
-        group.add(this._addSwitch("Show Power Unit", "show-power-unit"));
-        group.add(this._addSwitch("Show Decimal Values", "show-decimal-value", "Show additional digits after decimal point"));
+        group.add(this._addSwitch(_('Show Temperature Unit'), "show-temperature-unit"));
+        group.add(this._addSwitch(_('Show Rotation Rate Unit'), "show-rotationrate-unit"));
+        group.add(this._addSwitch(_('Show Voltage Unit'), "show-voltage-unit"));
+        group.add(this._addSwitch(_('Show Power Unit'), "show-power-unit"));
+        group.add(this._addSwitch(_('Show Decimal Values'), "show-decimal-value", _('Show additional digits after decimal point')));
         return group;
     }
 
@@ -110,14 +110,14 @@ export default class FreonPreferences extends ExtensionPreferences {
             width_request: 320,
         });
 
-        group.add(this._addSwitch("lm-sensors", "use-generic-lmsensors", "Read sensors from lm-sensors"));
-        group.add(this._addSwitch("liquidctl", "use-generic-liquidctl", "Read sensors from liquidctl (v1.7.0+)"));
+        group.add(this._addSwitch(_('lm-sensors'), "use-generic-lmsensors", _('Read sensors from lm-sensors')));
+        group.add(this._addSwitch(_('liquidctl'), "use-generic-liquidctl", _('Read sensors from liquidctl (v1.7.0+)')));
 
         const freeimpi = new Adw.ComboRow({
-            title: _('FreeIMPI'),
-            model: new Gtk.StringList({strings: ["Disabled", "Direct", "pkexec"] }),
+            title: _('FreeIPMI'),
+            model: new Gtk.StringList({strings: [_("Disabled"), _("Direct"), "pkexec"] }),
             selected: this._settings.get_int("freeimpi-selected"),
-            subtitle: "Read sensors using ipmi-sensors from FreeIPMI"
+            subtitle: _("Read sensors using ipmi-sensors from FreeIPMI")
         });
         this._settings.bind("freeimpi-selected", freeimpi, "selected", Gio.SettingsBindFlags.NO_SENSETIVITY);
         group.add(freeimpi);
@@ -130,9 +130,9 @@ export default class FreonPreferences extends ExtensionPreferences {
             title: _('GPU Sensor Providers'),
             width_request: 320,
         });
-        group.add(this._addSwitch("Nvidia", "use-gpu-nvidia"));
-        group.add(this._addSwitch("Bumblebee + Nvidia", "use-gpu-bumblebeenvidia"));
-        group.add(this._addSwitch("Catalyst", "use-gpu-aticonfig"));
+        group.add(this._addSwitch(_('NVIDIA'), "use-gpu-nvidia"));
+        group.add(this._addSwitch(_('Bumblebee + NVIDIA'), "use-gpu-bumblebeenvidia"));
+        group.add(this._addSwitch(_('Catalyst'), "use-gpu-aticonfig"));
 
         return group;
     }
@@ -142,10 +142,10 @@ export default class FreonPreferences extends ExtensionPreferences {
             title: _('Drive Sensor Providers'),
             width_request: 320,
         });
-        group.add(this._addSwitch("Udisks2", "use-drive-udisks2"));
-        group.add(this._addSwitch("Hddtemp", "use-drive-hddtemp"));
-        group.add(this._addSwitch("smartctl", "use-drive-smartctl", "Read drive sensors using smartctl from smartmontools"));
-        group.add(this._addSwitch("nvme-cli", "use-drive-nvmecli"));
+        group.add(this._addSwitch(_('Udisks2'), "use-drive-udisks2"));
+        group.add(this._addSwitch(_('Hddtemp'), "use-drive-hddtemp"));
+        group.add(this._addSwitch(_('smartctl'), "use-drive-smartctl", _('Read drive sensors using smartctl from smartmontools')));
+        group.add(this._addSwitch(_('nvme-cli'), "use-drive-nvmecli"));
     
         return group;
     }
@@ -156,11 +156,11 @@ export default class FreonPreferences extends ExtensionPreferences {
             width_request: 320,
         })
     
-        group.add(this._addSwitch("Temperature", "show-temperature"));
-        group.add(this._addSwitch("Rotation Rate", "show-rotationrate"));
-        group.add(this._addSwitch("Voltage", "show-voltage"));
-        group.add(this._addSwitch("Power", "show-power"));
-        group.add(this._addSwitch("Battery", "show-battery-stats"));
+        group.add(this._addSwitch(_('Temperature'), "show-temperature"));
+        group.add(this._addSwitch(_('Rotation Rate'), "show-rotationrate"));
+        group.add(this._addSwitch(_('Voltage'), "show-voltage"));
+        group.add(this._addSwitch(_('Power'), "show-power"));
+        group.add(this._addSwitch(_('Battery'), "show-battery-stats"));
         return group
     }
 
@@ -168,17 +168,17 @@ export default class FreonPreferences extends ExtensionPreferences {
         const group = new Adw.PreferencesGroup({
             title: _('Group Items'),
             width_request: 320,
-            description: "Group three or more sensor of the same type",
+            description: _("Group three or more sensors of the same type"),
         })
-        group.add(this._addSwitch("Temperature", "group-temperature"));
-        group.add(this._addSwitch("Rotation Rate", "group-rotationrate"));
-        group.add(this._addSwitch("Voltage", "group-voltage"));
+        group.add(this._addSwitch(_('Temperature'), "group-temperature"));
+        group.add(this._addSwitch(_('Rotation Rate'), "group-rotationrate"));
+        group.add(this._addSwitch(_('Voltage'), "group-voltage"));
         return group;
     }
 
     _addSwitch(title, key, help = "") {
         const sw = new Adw.SwitchRow({
-            title: _(title),
+            title,
             active: this._settings.get_boolean(key),
             subtitle: help
         });

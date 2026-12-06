@@ -1,0 +1,458 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Freon GNOME Shell extension\n"
+"Report-Msgid-Bugs-To: https://github.com/UshakovVasilii/gnome-shell-extension-freon/issues\n"
+"POT-Creation-Date: 2026-06-21 00:00+0000\n"
+"PO-Revision-Date: 2026-12-06 18:30+0100\n"
+"Last-Translator: Swedish translation team\n"
+"Language-Team: Swedish\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: bumblebeeNvidiaUtil.js:79
+msgid "Bumblebee + NVIDIA"
+msgstr "Bumblebee + NVIDIA"
+
+#: extension.js:606
+msgid "Please run sensors-detect as root."
+msgstr "Kör sensors-detect som root."
+
+#: extension.js:607
+msgid ""
+"Please install lm_sensors.\n"
+"If this doesn't help, click here to report with your sensors output!"
+msgstr ""
+"Installera lm_sensors.\n"
+"Om det inte hjälper klickar du här för att rapportera felet tillsammans med utdata från sensors!"
+
+#: extension.js:674
+msgid "Average"
+msgstr "Medelvärde"
+
+#: extension.js:681
+msgid "Maximum"
+msgstr "Maxvärde"
+
+#: extension.js:697
+msgid " rpm"
+msgstr " rpm"
+
+#: extension.js:703
+msgid "%d%s"
+msgstr "%d%s"
+
+#: extension.js:711
+msgid "V"
+msgstr "V"
+
+#: extension.js:717 extension.js:728
+msgid "%s%.2f%s"
+msgstr "%s%.2f%s"
+
+#: extension.js:722
+msgid "W"
+msgstr "W"
+
+#: extension.js:779
+msgid "Go to the Freon wiki"
+msgstr "Öppna Freons wiki"
+
+#: extension.js:787
+msgid "Sensor Settings"
+msgstr "Sensorinställningar"
+
+#: extension.js:904 prefs.js:154 prefs.js:171
+msgid "Temperature"
+msgstr "Temperatur"
+
+#: extension.js:921 prefs.js:157 prefs.js:175
+msgid "Rotation Rate"
+msgstr "Rotationshastighet"
+
+#: extension.js:929 prefs.js:160 prefs.js:179
+msgid "Voltage"
+msgstr "Spänning"
+
+#: prefs.js:32
+msgid "Display Options"
+msgstr "Visningsalternativ"
+
+#: prefs.js:37
+msgid "Poll Sensors Every (sec)"
+msgstr "Avläs sensorer varje (s)"
+
+#: prefs.js:46
+msgid "Position on Panel"
+msgstr "Placering på panelen"
+
+#: prefs.js:47
+msgid "Left"
+msgstr "Vänster"
+
+#: prefs.js:47
+msgid "Center"
+msgstr "Mitten"
+
+#: prefs.js:47
+msgid "Right"
+msgstr "Höger"
+
+#: prefs.js:52
+msgid "Index on Panel"
+msgstr "Index på panelen"
+
+#: prefs.js:61 schemas/org.gnome.shell.extensions.sensors.gschema.xml:32
+msgid "Show Icon on Panel"
+msgstr "Visa ikon på panelen"
+
+#: prefs.js:64
+msgid "Temperature Unit"
+msgstr "Temperaturenhet"
+
+#: prefs.js:65
+msgid "°C"
+msgstr "°C"
+
+#: prefs.js:65
+msgid "°F"
+msgstr "°F"
+
+#: prefs.js:70
+msgid "Show Temperature Unit"
+msgstr "Visa temperaturenhet"
+
+#: prefs.js:73
+msgid "Show Rotation Rate Unit"
+msgstr "Visa enhet för rotationshastighet"
+
+#: prefs.js:76
+msgid "Show Voltage Unit"
+msgstr "Visa spänningsenhet"
+
+#: prefs.js:79
+msgid "Show Power Unit"
+msgstr "Visa effektenhet"
+
+#: prefs.js:82
+msgid "Show Decimal Values"
+msgstr "Visa decimaler"
+
+#: prefs.js:83
+msgid "Show additionnal digits after decimal point"
+msgstr "Visa extra siffror efter decimaltecknet"
+
+#: prefs.js:89
+msgid "Generic Sensor Providers"
+msgstr "Generella sensorkällor"
+
+#: prefs.js:95 schemas/org.gnome.shell.extensions.sensors.gschema.xml:86
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:87
+msgid "Read sensors from lm-sensors"
+msgstr "Läs av sensorer från lm-sensors"
+
+#: prefs.js:99 schemas/org.gnome.shell.extensions.sensors.gschema.xml:92
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:93
+msgid "Read sensors using ipmi-sensors from FreeIPMI"
+msgstr "Läs av sensorer med ipmi-sensors från FreeIPMI"
+
+#: prefs.js:103
+msgid "Direct"
+msgstr "Direkt"
+
+#: prefs.js:111
+msgid "Read sensors from liquidctl (requires v1.7.0 or later)"
+msgstr "Läs av sensorer från liquidctl (kräver version 1.7.0 eller senare)"
+
+#: prefs.js:114
+msgid "GPU Sensor Providers"
+msgstr "Sensorkällor för GPU"
+
+#: prefs.js:128
+msgid "Drive Sensor Providers"
+msgstr "Sensorkällor för diskar"
+
+#: prefs.js:140
+msgid "Read drive sensors using smartctl from smartmontools"
+msgstr "Läs av disksensorer med smartctl från smartmontools"
+
+#: prefs.js:149
+msgid "Show Sensors"
+msgstr "Visa sensorer"
+
+#: prefs.js:163
+msgid "Power"
+msgstr "Effekt"
+
+#: prefs.js:166
+msgid "Group Items"
+msgstr "Gruppera objekt"
+
+#: prefs.js:172 schemas/org.gnome.shell.extensions.sensors.gschema.xml:165
+msgid "Group three or more temperature sensors"
+msgstr "Gruppera tre eller fler temperatursensorer"
+
+#: prefs.js:176
+msgid "Group three or more rotation rate sensors"
+msgstr "Gruppera tre eller fler rotationshastighetssensorer"
+
+#: prefs.js:180 schemas/org.gnome.shell.extensions.sensors.gschema.xml:177
+msgid "Group three or more voltage sensors"
+msgstr "Gruppera tre eller fler spänningssensorer"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:8
+msgid "Sensors to show in panel"
+msgstr "Sensorer som visas på panelen"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:9
+msgid "Select the sensord whose values has to be shown in the panel"
+msgstr "Välj sensor vars värden ska visas på panelen"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:14
+msgid "Seconds before next update"
+msgstr "Sekunder till nästa uppdatering"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:15
+msgid ""
+"This is the seconds after CPU temperature extension updates the data from "
+"the system"
+msgstr "Antal sekunder mellan temperaturtilläggets avläsningar av systemdata"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:20
+msgid "Position in Panel"
+msgstr "Placering på panelen"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:21
+msgid "Position in Panel ('left', 'center', 'right')"
+msgstr "Placering på panelen ('left', 'center', 'right')"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:26
+msgid "Index in panel box"
+msgstr "Index i panelrutan"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:27
+msgid ""
+"Index within the selected panel box (0: first, 1: second, ..., -1: last)"
+msgstr "Index i den valda panelrutan (0: först, 1: näst först, ..., -1: sist)"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:33
+msgid "Show sensor icon on top panel"
+msgstr "Visa sensorikon i systemraden"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:38
+msgid "Display Temperature"
+msgstr "Visa temperatur"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:39
+msgid "Display temperature"
+msgstr "Visa temperatur"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:44
+msgid "Unit"
+msgstr "Enhet"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:45
+msgid ""
+"The unit ('centigrade' or 'fahrenheit') the extension should display the "
+"temperature in"
+msgstr ""
+"Enheten ('centigrade' eller 'fahrenheit') som tillägget ska visa "
+"temperaturen i"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:50
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:51
+msgid "Show degrees celsius/fahrenheit on Panel"
+msgstr "Visa grader Celsius/Fahrenheit på panelen"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:56
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:57
+msgid "Show RPM on Panel"
+msgstr "Visa varvtal (rpm) på panelen"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:62
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:63
+msgid "Show volts on Panel"
+msgstr "Visa volt på panelen"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:68
+msgid "Display Power"
+msgstr "Visa effekt"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:69
+msgid "Display power"
+msgstr "Visa effekt"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:74
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:75
+msgid "Show Watts on Panel"
+msgstr "Visa watt på panelen"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:80
+msgid "Show decimal value"
+msgstr "Visa decimalvärde"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:81
+msgid "Show one digit after decimal"
+msgstr "Visa en siffra efter decimaltecknet"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:98
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:99
+msgid "Method to run FreeIPMI utility"
+msgstr "Metod för att köra FreeIPMI-verktyget"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:104
+msgid "Read sensors from liquidctl"
+msgstr "Läs av sensorer från liquidctl"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:105
+msgid "Read sensors from (requires liquidctl v1.7.0 or later)"
+msgstr "Läs av sensorer från liquidctl (kräver version v1.7.0 eller senare)"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:110
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:111
+msgid "Read GPU sensors from NVIDIA driver"
+msgstr "Läs av GPU-sensorer från NVIDIA-drivrutinen"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:116
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:117
+msgid "Read GPU sensors from Bumblebee + NVIDIA driver"
+msgstr "Läs av GPU-sensorer från Bumblebee + NVIDIA-drivrutinen"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:122
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:123
+msgid "Read GPU sensors from Catalyst driver"
+msgstr "Läs av GPU-sensorer från Catalyst-drivrutinen"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:128
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:129
+msgid "Read drive sensors from Udisks2"
+msgstr "Läs av disksensorer från Udisks2"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:134
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:135
+msgid "Read drive sensors using Hddtemp"
+msgstr "Läs av disksensorer med Hddtemp"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:140
+msgid "Read drive sensors using smartctl"
+msgstr "Läs av disksensorer med smartctl"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:141
+msgid "Read drive sensors using smartctl from smartmontool"
+msgstr "Läs av disksensorer med smartctl från smartmontools"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:146
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:147
+msgid "Read drive sensors using nvme-cli"
+msgstr "Läs av disksensorer med nvme-cli"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:152
+msgid "Display rotationrate"
+msgstr "Visa rotationshastighet"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:153
+msgid "Display rotation rate (per minute)"
+msgstr "Visa rotationshastighet (varv per minut)"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:158
+msgid "Display voltage"
+msgstr "Visa spänning"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:159
+msgid "Display voltage of various components"
+msgstr "Visa spänningen hos olika komponenter"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:164
+msgid "Group temperature menu items"
+msgstr "Gruppera temperaturvärden i menyn"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:170
+msgid "Group Fan speed menu items"
+msgstr "Gruppera fläkthastigheter i menyn"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:171
+msgid "Group three or more fan sensors"
+msgstr "Gruppera tre eller fler fläktsensorer"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:176
+msgid "Group voltage menu items"
+msgstr "Gruppera spänningsvärden i menyn"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:182
+msgid "Enable debug logging"
+msgstr "Aktivera felsökningsloggning"
+
+#: schemas/org.gnome.shell.extensions.sensors.gschema.xml:183
+msgid "Enable debug logging from the extension"
+msgstr "Aktivera tilläggets felsökningsloggning"
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:21
+msgid "General"
+msgstr "Allmänt"
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:59
+msgid "Sensor Polling Interval"
+msgstr "Intervall för sensoravläsning"
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:71
+msgid "Panel Position"
+msgstr "Placering på panelen"
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:103
+msgid "Show additional digits after decimal point"
+msgstr "Visa extra siffror efter decimaltecknet"
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:113
+msgid "lm-sensors"
+msgstr "lm-sensors"
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:114
+msgid "liquidctl"
+msgstr "liquidctl"
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:114
+msgid "Read sensors from liquidctl (v1.7.0+)"
+msgstr "Läs av sensorer från liquidctl (v1.7.0+)"
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:117
+msgid "FreeIPMI"
+msgstr "FreeIPMI"
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:118
+msgid "Disabled"
+msgstr "Inaktiverad"
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:133
+msgid "NVIDIA"
+msgstr "NVIDIA"
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:135
+msgid "Catalyst"
+msgstr "Catalyst"
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:145
+msgid "Udisks2"
+msgstr "Udisks2"
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:146
+msgid "Hddtemp"
+msgstr "Hddtemp"
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:147
+msgid "smartctl"
+msgstr "smartctl"
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:148
+msgid "nvme-cli"
+msgstr "nvme-cli"
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:163
+msgid "Battery"
+msgstr "Batteri"
+
+#: freon@UshakovVasilii_Github.yahoo.com/prefs.js:171
+msgid "Group three or more sensors of the same type"
+msgstr "Gruppera tre eller fler sensorer av samma typ"
